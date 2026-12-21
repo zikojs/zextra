@@ -20,7 +20,6 @@
   },
   "keywords": [
     "zikojs",
-    "ziko",
     "lottiefiles",
     "lottie-web",
     "animation"
@@ -46,7 +45,7 @@
   },
   "dependencies": {
     "@lottiefiles/lottie-player": "^2.0.12",
-    "zextra": "catalog:",
+    "zextra": "workspace:*",
     "ziko": "catalog:"
   }
 }

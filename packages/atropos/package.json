@@ -42,6 +42,7 @@
   },
   "dependencies": {
     "atropos": "^2.0.2",
+    "zextra": "workspace:*",
     "ziko": "catalog:"
   }
 }

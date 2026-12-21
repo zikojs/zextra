@@ -43,7 +43,6 @@
   },
   "dependencies": {
     "leaflet": "^1.9.4",
-    "zextra": "catalog:",
     "ziko": "catalog:"
   }
 }
