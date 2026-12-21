@@ -22,12 +22,11 @@
   },
     "repository": {
     "type": "git",
-    "url": "git+https://github.com/zakarialaoui10/addons.git",
+    "url": "git+https://github.com/zikojs/zextra.git",
     "directory": "packages/atropos"
   },
   "author": "zakaria elalaoui",
   "keywords": [
-    "ziko",
     "zikojs",
     "3d",
     "gesture",

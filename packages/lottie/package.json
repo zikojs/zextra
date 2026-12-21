@@ -15,7 +15,7 @@
   "author": "zakaria elaloui",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/zikojs/addons.git",
+    "url": "git+https://github.com/zikojs/zextra.git",
     "directory": "packages/lottie"
   },
   "keywords": [
