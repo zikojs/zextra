@@ -45,7 +45,7 @@
   "dependencies": {
     "mermaid": "^11.17.2",
     "yaml": "^2.9.0",
-    "zextra": "catalog:",
+    "zextra": "workspace:*",
     "ziko": "catalog:"
   }
 }
