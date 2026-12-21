@@ -1,0 +1,48 @@
+{
+  "name": "@zikojs/atropos",
+  "version": "0.1.1",
+  "description": "Atropos integration for ZikoJS — create touch-friendly 3D parallax effects and interactive elements.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./src/index.js"
+    },
+    "./no-css" : {
+      "import" : "./src/main.js"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "cross-env NODE_ENV=development rollup --config rollup.config.js",
+    "watch": "cross-env NODE_ENV=development rollup --config rollup.config.js -w",
+    "build": "cross-env NODE_ENV=production rollup --config rollup.config.js"
+  },
+    "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zakarialaoui10/addons.git",
+    "directory": "packages/atropos"
+  },
+  "author": "zakaria elalaoui",
+  "keywords": [
+    "ziko",
+    "zikojs",
+    "3d",
+    "gesture",
+    "atropos"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "catalog:",
+    "@rollup/plugin-node-resolve": "catalog:",
+    "@rollup/plugin-terser": "catalog:",
+    "cross-env": "catalog:",
+    "rollup": "catalog:"
+  },
+  "dependencies": {
+    "atropos": "^2.0.2",
+    "ziko": "catalog:"
+  }
+}
