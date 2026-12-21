@@ -1,6 +1,6 @@
 {
   "name": "@zikojs/lottie",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "description": "Lottie player element for zikojs",
   "type": "module",
   "publishConfig": {
