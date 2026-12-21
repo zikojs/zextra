@@ -1,6 +1,6 @@
 {
   "name": "zextra",
-  "version": "1.15.3",
+  "version": "1.15.4",
   "description": "zikojs extra components",
   "main": "src/index.js",
   "type": "module",
@@ -48,6 +48,11 @@
     "build": "npm run build:ui & npm run build:canvas"
   },
   "author": "zakaria elalaoui",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zikojs/zextra.git",
+    "directory": "packages/zextra"
+  },
   "keywords": [
     "zikojs"
   ],
