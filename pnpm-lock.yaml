@@ -223,7 +223,7 @@ importers:
         version: link:../packages/3rd-party/atropos
       '@zikojs/leaflet':
         specifier: workspace:*
-        version: link:../packages/3rd-party/laeflet
+        version: link:../packages/3rd-party/leaflet
       '@zikojs/lottie':
         specifier: workspace:*
         version: link:../packages/3rd-party/lottie
@@ -275,7 +275,7 @@ importers:
         specifier: 'catalog:'
         version: 4.68.8
 
-  packages/3rd-party/laeflet:
+  packages/3rd-party/leaflet:
     dependencies:
       leaflet:
         specifier: ^1.9.4
