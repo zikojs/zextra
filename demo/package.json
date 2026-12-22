@@ -16,6 +16,7 @@
     "@zikojs/mind-elixir": "workspace:*",
     "@zikojs/sortable": "workspace:*",
     "@zikojs/tabulator": "workspace:*",
+    "@zikojs/swiper": "workspace:*",
     "@zikojs/notebook": "^0.18.0",
     "@zikojs/notebook-vite-resolver": "^0.3.0",
     "zextra": "workspace:*"

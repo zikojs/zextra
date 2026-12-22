@@ -1,0 +1,54 @@
+{
+  "name": "@zikojs/swiper",
+  "version": "0.1.0",
+  "description": "Swiper integration for ZikoJS",
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": {
+      "import": "./src/index.js"
+    },
+    "./no-css": {
+      "import": "./src/main.js"
+    },
+    "./style": {
+      "import": "./src/style.css"
+    }
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "cross-env NODE_ENV=development rollup --config rollup.config.js",
+    "watch": "cross-env NODE_ENV=development rollup --config rollup.config.js -w",
+    "build": "cross-env NODE_ENV=production rollup --config rollup.config.js"
+  },
+  "author": "zakaria elalaoui",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zikojs/zextra.git",
+    "directory": "packages/3rd-party/swiper"
+  },
+  "keywords": [
+    "zikojs",
+    "swiper",
+    "slider",
+    "carousel"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "catalog:",
+    "@rollup/plugin-node-resolve": "catalog:",
+    "@rollup/plugin-terser": "catalog:",
+    "cross-env": "catalog:",
+    "rollup": "catalog:"
+  },
+  "dependencies": {
+    "swiper": "^14.5.0",
+    "ziko": "catalog:"
+  }
+}

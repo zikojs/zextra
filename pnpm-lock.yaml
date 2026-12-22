@@ -242,6 +242,9 @@ importers:
       '@zikojs/sortable':
         specifier: workspace:*
         version: link:../packages/3rd-party/sortable
+      '@zikojs/swiper':
+        specifier: workspace:*
+        version: link:../packages/3rd-party/swiper
       '@zikojs/tabulator':
         specifier: workspace:*
         version: link:../packages/3rd-party/tabulator
@@ -401,6 +404,31 @@ importers:
       sortablejs:
         specifier: ^1.15.7
         version: 1.15.7
+      ziko:
+        specifier: 'catalog:'
+        version: 2.0.0-rc.16
+    devDependencies:
+      '@rollup/plugin-commonjs':
+        specifier: 'catalog:'
+        version: 29.0.3(rollup@4.68.8)
+      '@rollup/plugin-node-resolve':
+        specifier: 'catalog:'
+        version: 16.0.3(rollup@4.68.8)
+      '@rollup/plugin-terser':
+        specifier: 'catalog:'
+        version: 1.0.2(rollup@4.68.8)
+      cross-env:
+        specifier: 'catalog:'
+        version: 10.1.0
+      rollup:
+        specifier: 'catalog:'
+        version: 4.68.8
+
+  packages/3rd-party/swiper:
+    dependencies:
+      swiper:
+        specifier: ^14.5.0
+        version: 14.5.0
       ziko:
         specifier: 'catalog:'
         version: 2.0.0-rc.16
@@ -2183,6 +2211,10 @@ packages:
     resolution: {integrity: sha512-2GJ4h3rl13qYTdwllaK6QlL8tG+UrM8626V2Ylcd/yBUv2Y/EwLsYisVV6UDCRmlk+C74G8nMpxJCk0RWPdDCw==}
     engines: {node: '>=10.13.0'}
     hasBin: true
+
+  swiper@14.5.0:
+    resolution: {integrity: sha512-d4fR/Dj27KfLksSpz9/Ji2PdZJZZPTLBP83vZGHfJEDuWBt8EPXMpy9aM7KEEE+oSWR7T2i7lfrgJMdaox8WSg==}
+    engines: {node: '>= 4.7.0'}
 
   tabulator-tables@6.7.1:
     resolution: {integrity: sha512-6CMy17XdemQaIdg1BOqD5K6nzF2xoD47eRNiBYJBK+QrLWji7sgukyPjKXYrjRdWLwbGENdUsiAYJrNS3XeUfw==}
@@ -4195,6 +4227,8 @@ snapshots:
       picocolors: 1.1.1
       sax: 1.6.1
       stable: 0.1.8
+
+  swiper@14.5.0: {}
 
   tabulator-tables@6.7.1: {}
 

@@ -1,0 +1,16 @@
+@import 'swiper/css';
+@import 'swiper/css/navigation';
+@import 'swiper/css/pagination';
+
+.swiper {
+  --swiper-theme-color: #4f46e5;
+}
+
+.swiper .swiper-pagination-bullet {
+  background: currentColor;
+  opacity: 0.35;
+}
+
+.swiper .swiper-pagination-bullet-active {
+  opacity: 1;
+}
