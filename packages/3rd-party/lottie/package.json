@@ -1,6 +1,6 @@
 {
   "name": "@zikojs/lottie",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Lottie player element for zikojs",
   "type": "module",
   "publishConfig": {
@@ -16,7 +16,7 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/zikojs/zextra.git",
-    "directory": "packages/lottie"
+    "directory": "packages/3rd-party/lottie"
   },
   "keywords": [
     "zikojs",

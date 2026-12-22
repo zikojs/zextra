@@ -1,6 +1,6 @@
 {
   "name": "@zikojs/mermaid",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "Mermaid adapter for zikojs",
   "type": "module",
   "publishConfig": {
@@ -16,7 +16,7 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/zikojs/zextra.git",
-    "directory": "packages/mermaid"
+    "directory": "packages/3rd-party/mermaid"
   },
   "keywords": [
     "zikojs",
