@@ -1,0 +1,73 @@
+@import 'tabulator-tables/dist/css/tabulator_modern.min.css';
+
+.tabulator {
+  background: #fff;
+  border: 1px solid #dbe3ef;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgb(15 23 42 / 6%);
+  color: #1e293b;
+  font-family: inherit;
+  font-size: 14px;
+  overflow: hidden;
+}
+
+.tabulator .tabulator-header {
+  background: #f8fafc;
+  border-bottom: 1px solid #dbe3ef;
+  color: #334155;
+  font-weight: 600;
+}
+
+.tabulator .tabulator-header .tabulator-col {
+  background: transparent;
+  border-right: 1px solid #e2e8f0;
+}
+
+.tabulator .tabulator-header .tabulator-col.tabulator-col-group {
+  background: #f1f5f9;
+}
+
+.tabulator .tabulator-header .tabulator-col .tabulator-col-content {
+  padding: 10px 12px;
+}
+
+.tabulator .tabulator-header .tabulator-col.tabulator-sortable:hover {
+  background: #eef2ff;
+}
+
+.tabulator .tabulator-header-filter input {
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  color: #1e293b;
+  font: inherit;
+  padding: 6px 8px;
+}
+
+.tabulator .tabulator-header-filter input:focus {
+  border-color: #6366f1;
+  outline: 2px solid rgb(99 102 241 / 18%);
+}
+
+.tabulator .tabulator-tableholder .tabulator-table {
+  background: #fff;
+}
+
+.tabulator .tabulator-row {
+  background: #fff;
+  border-bottom: 1px solid #eef2f7;
+  color: #1e293b;
+}
+
+.tabulator .tabulator-row:nth-child(even) {
+  background: #f8fafc;
+}
+
+.tabulator .tabulator-row:hover {
+  background: #eef4ff;
+}
+
+.tabulator .tabulator-row .tabulator-cell {
+  border-right: 1px solid #f1f5f9;
+  padding: 10px 12px;
+}
