@@ -1,6 +1,6 @@
 {
   "name": "@zikojs/atropos",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Atropos integration for ZikoJS — create touch-friendly 3D parallax effects and interactive elements.",
   "type": "module",
   "exports": {
@@ -23,7 +23,7 @@
     "repository": {
     "type": "git",
     "url": "git+https://github.com/zikojs/zextra.git",
-    "directory": "packages/atropos"
+    "directory": "packages/3rd-party/atropos"
   },
   "author": "zakaria elalaoui",
   "keywords": [

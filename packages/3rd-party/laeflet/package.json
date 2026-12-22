@@ -16,7 +16,7 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/zikojs/zextra.git",
-    "directory": "packages/laeflet"
+    "directory": "packages/3rd-party/laeflet"
   },
   "keywords": [
     "zikojs",
