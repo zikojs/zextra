@@ -1,4 +1,4 @@
-name: Publish Notebook packages
+name: Publish Zextra packages
 
 on:
   workflow_dispatch:
