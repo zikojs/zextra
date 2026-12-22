@@ -1,7 +1,7 @@
 packages:
-  # - "packages/*"
-  - "packages/*/*/*"
-  # - "packages/*/*/*"
+  - "packages/*"
+  - "packages/*/*"
+  - "packages/3rd-party/*"
   - "packages/*/test"
   - "demo/"
 catalog:
