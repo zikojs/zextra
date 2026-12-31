@@ -12,13 +12,14 @@
     "@zikojs/atropos": "workspace:*",
     "@zikojs/leaflet": "workspace:*",
     "@zikojs/lottie": "workspace:*",
+    "@zikojs/lucide": "catalog:",
     "@zikojs/mermaid": "workspace:*",
     "@zikojs/mind-elixir": "workspace:*",
-    "@zikojs/sortable": "workspace:*",
-    "@zikojs/tabulator": "workspace:*",
-    "@zikojs/swiper": "workspace:*",
     "@zikojs/notebook": "^0.18.0",
     "@zikojs/notebook-vite-resolver": "^0.3.0",
+    "@zikojs/sortable": "workspace:*",
+    "@zikojs/swiper": "workspace:*",
+    "@zikojs/tabulator": "workspace:*",
     "zextra": "workspace:*"
   },
   "devDependencies": {
