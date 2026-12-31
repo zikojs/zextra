@@ -1,100 +1,103 @@
-/* Document Setup */
-/* body {
-    background-color: #0b0b0c;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-    margin: 0;
-    overflow: hidden;
-} */
-
-
-/* Base Card Container Setup */
 .zextra-electric-border {
-    position: relative;
-    width: 350px;
-    height: 220px;
-    border-radius: var(--border-radius);
-    isolation: isolate;
-    background: #121214; 
-    color: #ffffff;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 28rem;
+  min-height: 220px;
+  border: 1px solid var(--border, #e4e4e7);
+  border-radius: var(--radius, 0.75rem);
+  background: var(--card, #fff);
+  color: var(--card-foreground, #09090b);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 5%);
 }
 
-/* Content Layout Positioning */
 .zextra-electric-border .card-content {
-    position: relative;
-    z-index: 1;
-    padding: 28px;
-    width: 100%;
-    height: 100%;
-    box-sizing: border-box;
-    border-radius: inherit;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  display: flex;
+  min-height: inherit;
+  flex-direction: column;
+  justify-content: center;
+  padding: 1.5rem;
+  border-radius: inherit;
 }
 
-.card-content h3 {
-    margin: 0 0 10px 0;
-    font-size: 1.5rem;
-    font-weight: 600;
-    letter-spacing: -0.025em;
+.zextra-electric-border .card-content h1,
+.zextra-electric-border .card-content h2,
+.zextra-electric-border .card-content h3,
+.zextra-electric-border .card-content h4,
+.zextra-electric-border .card-content h5,
+.zextra-electric-border .card-content h6 {
+  margin: 0 0 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.4;
 }
 
-.card-content p {
-    margin: 0;
-    font-size: 0.95rem;
-    color: #a1a1aa;
-    line-height: 1.5;
+.zextra-electric-border .card-content p {
+  margin: 0;
+  color: var(--muted-foreground, #71717a);
+  font-size: 0.875rem;
+  line-height: 1.5;
 }
 
-/* Canvas Centering Layer */
 .zextra-electric-border .canvas-wrapper {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    pointer-events: none;
-    z-index: 2;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 2;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
 }
 
 .zextra-electric-border .canvas-wrapper canvas {
-    display: block;
+  display: block;
 }
 
-/* Layered Box Glow Effects */
 .zextra-electric-border .glow-layers {
-    position: absolute;
-    inset: 0;
-    border-radius: inherit;
-    pointer-events: none;
-    z-index: 0;
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
 }
 
 .zextra-electric-border .glow-layer {
-    position: absolute;
-    inset: 0;
-    border-radius: inherit;
-    pointer-events: none;
+  position: absolute;
+  inset: 0;
+  border: 1px solid var(--electric-border-color, currentColor);
+  border-radius: inherit;
+  pointer-events: none;
 }
 
 .zextra-electric-border .glow-1 {
-    border: 2px solid var(--electric-border-color);
-    opacity: 0.6;
-    filter: blur(1px);
+  opacity: 0.45;
+  filter: blur(1px);
 }
 
 .zextra-electric-border .glow-2 {
-    border: 2px solid var(--electric-border-color);
-    filter: blur(4px);
+  opacity: 0.28;
+  filter: blur(5px);
 }
 
 .zextra-electric-border .glow-3 {
-    z-index: -1;
-    transform: scale(1.1);
-    opacity: 0.3;
-    filter: blur(32px);
-    background: linear-gradient(-30deg, var(--electric-border-color), transparent, var(--electric-border-color));
+  z-index: -1;
+  transform: scale(1.04);
+  opacity: 0.12;
+  filter: blur(24px);
+  background: linear-gradient(
+    -30deg,
+    var(--electric-border-color, currentColor),
+    transparent,
+    var(--electric-border-color, currentColor)
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .zextra-electric-border .canvas-wrapper {
+    display: none;
+  }
 }
